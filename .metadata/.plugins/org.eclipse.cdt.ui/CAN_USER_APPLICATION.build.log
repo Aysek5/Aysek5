@@ -1,0 +1,10 @@
+21:23:32 **** Build of configuration Debug for project CAN_USER_APPLICATION ****
+make -j16 all 
+arm-none-eabi-size  CAN_USER_APPLICATION.elf 
+   text	   data	    bss	    dec	    hex	filename
+   7408	     20	   1652	   9080	   2378	CAN_USER_APPLICATION.elf
+Finished building: default.size.stdout
+ 
+
+21:23:33 Build Finished. 0 errors, 0 warnings. (took 133ms)
+

@@ -1,0 +1,24 @@
+/*
+ * bootloader_command_Id.h
+ *
+ *  Created on: 29 Tem 2023
+ *      Author: mfati
+ */
+
+#ifndef BL_DRIVER_BOOTLOADER_INC_BOOTLOADER_COMMAND_ID_H_
+#define BL_DRIVER_BOOTLOADER_INC_BOOTLOADER_COMMAND_ID_H_
+
+#define CAN_BL_ENTERY_REQUEST_ID		0x2A
+
+#define CAN_BL_GET_VERSION_ID			0x20
+#define CAN_BL_GET_HELP_ID				0x21
+#define CAN_BL_GET_CID_ID				0x22
+#define CAN_BL_GET_RDP_STATUS_ID		0x23
+#define CAN_BL_GO_TO_PROGRAM_ID			0x24
+#define CAN_BL_FLASH_ERASE_ID			0x25
+#define CAN_BL_MEM_WRITE_ID				0x26
+#define CAN_BL_MEM_READ_ID				0x27
+#define CAN_BL_GET_UNIQUE_ID			0x28
+#define CAN_BL_MEM_WRITE_CRC_LENGTH_ID 	0x29
+
+#endif /* BL_DRIVER_BOOTLOADER_INC_BOOTLOADER_COMMAND_ID_H_ */

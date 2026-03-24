@@ -1,0 +1,10 @@
+21:09:50 **** Incremental Build of configuration Debug for project CAN_BOOTLOADER ****
+make -j16 all 
+arm-none-eabi-size  CAN_BOOTLOADER.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14984	     20	   3404	  18408	   47e8	CAN_BOOTLOADER.elf
+Finished building: default.size.stdout
+ 
+
+21:09:50 Build Finished. 0 errors, 0 warnings. (took 208ms)
+

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;CAN_USER_APPLICATION2/CAN_USER_APPLICATION.ioc&apos; to &apos;CAN_USER_APPLICATION2.ioc&apos;" description="Rename resource &apos;CAN_USER_APPLICATION.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="CAN_USER_APPLICATION.ioc" name="CAN_USER_APPLICATION2.ioc" stamp="1770308199589" updateReferences="true"/>
+</session>

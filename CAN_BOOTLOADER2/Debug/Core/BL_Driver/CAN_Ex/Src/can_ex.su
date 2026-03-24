@@ -1,0 +1,10 @@
+../Core/BL_Driver/CAN_Ex/Src/can_ex.c:10:6:CAN_Initialization	16	static
+../Core/BL_Driver/CAN_Ex/Src/can_ex.c:21:6:CAN_Filter_Initialization	56	static
+../Core/BL_Driver/CAN_Ex/Src/can_ex.c:46:6:CAN_Tx_Message_Initialization	24	static
+../Core/BL_Driver/CAN_Ex/Src/can_ex.c:57:6:CAN_Rx_Message_Initialization	24	static
+../Core/BL_Driver/CAN_Ex/Src/can_ex.c:64:6:CAN_Write_Bits	96	static
+../Core/BL_Driver/CAN_Ex/Src/can_ex.c:76:6:CAN_64Bits_To_8_Bytes	32	static
+../Core/BL_Driver/CAN_Ex/Src/can_ex.c:87:6:CAN_Send_Message	24	static
+../Core/BL_Driver/CAN_Ex/Src/can_ex.c:102:6:CAN_Read_Bits	56	static
+../Core/BL_Driver/CAN_Ex/Src/can_ex.c:111:6:CAN_8Bytes_To_64Bits	144	static
+../Core/BL_Driver/CAN_Ex/Src/can_ex.c:125:6:CAN_Receive_Message	16	static
